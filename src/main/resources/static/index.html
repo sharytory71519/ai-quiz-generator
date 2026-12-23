@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Quiz Generator</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<table class="page" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td colspan="2" class="banner">
+      <span class="orb"></span>
+      <span class="logo">AI Quiz <span>Generator</span></span>
+      <div class="slogan">Write a quiz, make one from your notes, see how your class did.</div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="navbar">
+      <a href="#/">Quizzes</a><a href="#/new">Create</a><a href="#/generate">Generate</a>
+    </td>
+  </tr>
+  <tr>
+    <td class="sidebar" valign="top">
+      <div class="box">
+        <div class="box-title">Menu</div>
+        <ul>
+          <li><a href="#/">All quizzes</a></li>
+          <li><a href="#/new">Create a quiz</a></li>
+          <li><a href="#/generate">Generate from text</a></li>
+        </ul>
+      </div>
+      <div class="box">
+        <div class="box-title">Statistics</div>
+        <div class="box-body" id="stats">Loading...</div>
+      </div>
+      <div class="box">
+        <div class="box-title">Tip</div>
+        <div class="box-body">Longer text with full sentences make for a more in-depth question for users to understand.</div>
+      </div>
+    </td>
+    <td class="content" valign="top">
+      <div id="msg"></div>
+      <div id="app"></div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" class="footer">
+      Team Project IT &middot; Vistula University &middot; 2026<br>
+      Arsenii Kolesnyk (71519) &middot; Felicia Mabvura (73299)
+    </td>
+  </tr>
+</table>
+<script src="app.js"></script>
+</body>
+</html>
