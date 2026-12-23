@@ -2,7 +2,7 @@
 
 Vistula University
 
-A web application for creating, generating and taking multiple-choice quizzes. Teachers can write quizzes by hand or generate them from educational text — either with a rule-based generator that needs no AI, or with a local large language model through **Spring AI** and **Ollama**. Students take a quiz, get their score immediately and the results are stored in a database.
+A web application for creating, generating and taking multiple-choice quizzes. Teachers can write quizzes by hand or generate them from educational text - either with a rule-based generator that needs no AI, or with a local large language model through **Spring AI** and **Ollama**. Students take a quiz, get their score immediately and the results are stored in a database.
 
 Topic **Spring AI vs LangChain4j**: the AI generator uses the Spring AI `ChatClient` with structured output.
 
@@ -26,7 +26,7 @@ FELICIA:
 1. Start the app (see "Run the application" below) and open http://localhost:8080.
 2. To write a quiz yourself, click **Create**, fill in the title and topic, type each question
    with its answers and select the correct one with the round button. Click **Save quiz**.
-3. To make a quiz from your notes, click **Generate**, paste at least 4–5 sentences of text,
+3. To make a quiz from your notes, click **Generate**, paste at least 4-5 sentences of text,
    choose how many questions you want and click **Generate**. Check the questions and save.
 4. To take a quiz, click **Take** next to it in the list, enter your name, choose your answers
    and click **Submit**. You see your score and which answers were right or wrong.
