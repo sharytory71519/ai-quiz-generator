@@ -114,8 +114,8 @@ erDiagram
 ### Prerequisites
 
 - **Java 21** (JDK) — check with `java -version`
-- Nothing else: Maven is downloaded automatically by the Maven Wrapper, and the H2 database is embedded.
-- *Optional, for AI generation:* [Ollama](https://ollama.com) with the `llama3.2` model.
+- Nothing else: Maven is downloaded automatically by the Maven Wrapper, and the H2 database is embedded
+- *Optional, for AI generation:* [Ollama](https://ollama.com) with the `llama3.2` model
 
 ### Run the application
 
@@ -130,7 +130,7 @@ cd ai-quiz-generator
 mvnw.cmd spring-boot:run
 ```
 
-Open **http://localhost:8080**. On first start the app creates a sample quiz ("HTTP status codes").
+Open **http://localhost:8080**. On first start the app creates a sample quiz ("HTTP status codes")
 
 ### Run with AI generation (optional)
 
@@ -145,7 +145,7 @@ APP_AI_ENABLED=true ./mvnw spring-boot:run
 $env:APP_AI_ENABLED="true"; .\mvnw.cmd spring-boot:run
 ```
 
-On the **Generate** page the **With AI** tab becomes active. Other settings (environment variables): `OLLAMA_BASE_URL` (default `http://localhost:11434`) and `OLLAMA_MODEL` (default `llama3.2`).
+On the **Generate** page the **With AI** tab becomes active. Other settings (environment variables): `OLLAMA_BASE_URL` (default `http://localhost:11434`) and `OLLAMA_MODEL` (default `llama3.2`)
 
 ### Run the tests
 
@@ -153,12 +153,12 @@ On the **Generate** page the **With AI** tab becomes active. Other settings (env
 ./mvnw test          # Windows: mvnw.cmd test
 ```
 
-6 tests: CRUD, validation, attempts/scoring and generation (API tests with MockMvc on an in-memory database), plus unit tests of the text generator.
+6 tests: CRUD, validation, attempts/scoring and generation (API tests with MockMvc on an in-memory database), plus unit tests of the text generator
 
 ### Database
 
-Data is stored in `./data/quizdb.mv.db`. To start from scratch, stop the app and delete the `data` folder.
-The H2 console is available at http://localhost:8080/h2-console (JDBC URL `jdbc:h2:file:./data/quizdb`, user `sa`, empty password).
+Data is stored in `./data/quizdb.mv.db`. To start from scratch, stop the app and delete the `data` folder
+The H2 console is available at http://localhost:8080/h2-console (JDBC URL `jdbc:h2:file:./data/quizdb`, user `sa`, empty password)
 
 ## REST API
 
