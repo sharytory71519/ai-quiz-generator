@@ -254,6 +254,17 @@ docs/screenshots/              # screenshots used in this README
 - Difficulty level and question count settings for AI generation
 - Statistics per question (which questions most students get wrong)
 
+## Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| `JAVA_HOME environment variable is not defined correctly` | Install Java 21 (e.g. Temurin) with "Set JAVA_HOME" enabled, then open a new terminal. |
+| `Port 8080 was already in use` | Another copy of the app is running: stop it with Ctrl+C or close that terminal. |
+| The "With AI" option is greyed out | AI mode is off. Start Ollama and run the app with `APP_AI_ENABLED=true` (see above). |
+| Generating with AI returns an error | Ollama is not running or the model is missing: run `ollama pull llama3.2` and `ollama serve`. |
+| "The text is too short" when generating | Paste at least 4–5 full sentences with different key words. |
+| I want to start with an empty database | Stop the app and delete the `data` folder. |
+
 ## Known limitations
 
 - No user accounts: anyone who can open the app can create, edit and delete quizzes.
