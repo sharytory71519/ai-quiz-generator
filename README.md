@@ -246,6 +246,15 @@ src/test/java/pl/vistula/quiz  # API and unit tests
 docs/screenshots/              # screenshots used in this README
 ```
 
+## Known limitations
+
+- No user accounts: anyone who can open the app can create, edit and delete quizzes.
+- The H2 database is a local file (`./data/quizdb`), so each computer has its own data.
+- The text generator creates "fill in the missing word" questions only; it does not understand
+  the meaning of the text. Better questions need the optional AI mode.
+- AI mode needs Ollama running locally with a downloaded model (~2 GB).
+- Students can see their score but there is no time limit and a quiz can be retaken freely.
+
 ## Development workflow
 
 Each feature was developed on its own branch and merged into `main` through a Pull Request, reviewed by the other team member:
