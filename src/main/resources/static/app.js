@@ -229,7 +229,21 @@ async function resultsView(id) {
       ${attempts.map((a, i) => `<tr class="${i % 2 ? 'odd' : ''}"><td>${i + 1}</td><td>${esc(a.studentName)}</td><td>${a.score} / ${a.total}</td>
         <td>${Math.round(100 * a.score / a.total)}%</td><td>${date(a.createdAt)}</td></tr>`).join('')}
     </table>`}
-    <p><a href="#/play/${id}">Take this quiz</a> | <a href="#/">Back to all quizzes</a></p>`;
+    <p>${attempts.length ? '<button type="button" id="csv">Download CSV</button> ' : ''}<a href="#/play/${id}">Take this quiz</a> | <a href="#/">Back to all quizzes</a></p>`;
+  if (attempts.length) $('csv').onclick = () => downloadCsv(quiz, attempts);
+}
+
+function downloadCsv(quiz, attempts) {
+  const cell = v => '"' + String(v).replace(/"/g, '""') + '"';
+  const rows = [['Student', 'Score', 'Total', 'Percent', 'Date']];
+  attempts.forEach(a => rows.push([a.studentName, a.score, a.total, Math.round(100 * a.score / a.total), date(a.createdAt)]));
+  const csv = rows.map(r => r.map(cell).join(';')).join('\r\n');
+  const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' });
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = quiz.title.replace(/[^\w-]+/g, '_') + '_results.csv';
+  link.click();
+  URL.revokeObjectURL(link.href);
 }
 
 async function route() {
