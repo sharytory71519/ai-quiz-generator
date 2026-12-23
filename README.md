@@ -262,3 +262,5 @@ Each feature was developed on its own branch and merged into `main` through a Pu
 - Spring AI Reference Documentation — https://docs.spring.io/spring-ai/reference/
 - Ollama — https://ollama.com
 - H2 Database — https://www.h2database.com
+
+Thank you!
