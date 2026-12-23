@@ -2,9 +2,9 @@
 
 Vistula University
 
-A web application for creating, generating and taking multiple-choice quizzes. Teachers can write quizzes by hand or generate them from educational text - either with a rule-based generator that needs no AI, or with a local large language model through **Spring AI** and **Ollama**. Students take a quiz, get their score immediately and the results are stored in a database.
+A web application for creating, generating and taking multiple-choice quizzes. Teachers can write quizzes by hand or generate them from educational text - either with a rule-based generator that needs no AI, or with a local large language model through **Spring AI** and **Ollama**. Students take a quiz, get their score immediately and the results are stored in a database
 
-Topic **Spring AI vs LangChain4j**: the AI generator uses the Spring AI `ChatClient` with structured output.
+Topic **Spring AI vs LangChain4j**: the AI generator uses the Spring AI `ChatClient` with structured output
 
 ## Authors and contributions
 
@@ -68,10 +68,10 @@ flowchart LR
     A -. HTTP .-> O[Ollama<br/>llama3.2]
 ```
 
-- **Controllers** (`pl.vistula.quiz.web`) expose the REST API and convert entities to response records (DTOs).
-- **Services** (`pl.vistula.quiz.service`) contain the business logic: saving quizzes, scoring attempts, choosing a generator and validating generated questions.
-- **Generators** (`pl.vistula.quiz.ai`) implement one `QuizGenerator` interface. `AiQuizGenerator` is created only when AI is enabled, so the application runs on any computer with Java, with or without Ollama.
-- **Frontend** (`src/main/resources/static`) is a single page that talks only to the REST API.
+- **Controllers** (`pl.vistula.quiz.web`) expose the REST API and convert entities to response records (DTOs)
+- **Services** (`pl.vistula.quiz.service`) contain the business logic: saving quizzes, scoring attempts, choosing a generator and validating generated questions
+- **Generators** (`pl.vistula.quiz.ai`) implement one `QuizGenerator` interface. `AiQuizGenerator` is created only when AI is enabled, so the application runs on any computer with Java, with or without Ollama
+- **Frontend** (`src/main/resources/static`) is a single page that talks only to the REST API
 
 ### Data model
 
