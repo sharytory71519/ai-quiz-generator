@@ -11,7 +11,7 @@ Topic **Spring AI vs LangChain4j**: the AI generator uses the Spring AI `ChatCli
 | Student | Student ID | GitHub | Contribution |
 |---|---|---|---|
 | Arsenii Kolesnyk | 71519 | [sharytory71519](https://github.com/sharytory71519) | Project setup, JPA data model and H2 database, quiz CRUD REST API, validation and error handling, quiz attempts and scoring, rule-based and Spring AI quiz generation, reviews of the frontend and documentation pull requests |
-| Felicia Mabvura | 73299 | [Felicia-Mabvura](https://github.com/Felicia-Mabvura) | Web frontend (all pages and the visual design), automated tests, Maven Wrapper, README documentation, screenshots and the "How to use the app" guide, reviews of the backend pull requests, testing and issue reports |
+| Felicia Mabvura | 73299 | [Felicia-Mabvura](https://github.com/Felicia-Mabvura) | Web frontend (all pages and the visual design), automated tests, Maven Wrapper, README documentation, screenshots and the "How to use the app" guide, reviews of the backend pull requests, testing and issue reports (Most of her pull requests were done by me because of a github verification issue) |
 
 ## Demonstration
 
