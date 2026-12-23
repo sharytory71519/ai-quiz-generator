@@ -1,11 +1,10 @@
 # AI Quiz Generator
 
-**Team Project IT — semester project (basic version, grade 3.0)**
-Vistula University, 2026/2027
+Vistula University
 
 A web application for creating, generating and taking multiple-choice quizzes. Teachers can write quizzes by hand or generate them from educational text — either with a rule-based generator that needs no AI, or with a local large language model through **Spring AI** and **Ollama**. Students take a quiz, get their score immediately and the results are stored in a database.
 
-The project is inspired by [vistula.devlabs.pl](https://vistula.devlabs.pl/) and connects to our presentation topic **A24 – Spring AI vs LangChain4j**: the AI generator uses the Spring AI `ChatClient` with structured output, exactly as shown in the presentation.
+Topic **Spring AI vs LangChain4j**: the AI generator uses the Spring AI `ChatClient` with structured output.
 
 ## Authors and contributions
 
@@ -14,11 +13,9 @@ The project is inspired by [vistula.devlabs.pl](https://vistula.devlabs.pl/) and
 | Arsenii Kolesnyk | 71519 | [sharytory71519](https://github.com/sharytory71519) | Project setup, JPA data model and H2 database, quiz CRUD REST API, validation and error handling, quiz attempts and scoring, rule-based and Spring AI quiz generation, reviews of the frontend and documentation pull requests |
 | Felicia Mabvura | 73299 | [Felicia-Mabvura](https://github.com/Felicia-Mabvura) | Web frontend (all pages and the visual design), automated tests, Maven Wrapper, README documentation, screenshots and the "How to use the app" guide, reviews of the backend pull requests, testing and issue reports |
 
-The full history of the work is visible in the commits and merged Pull Requests of this repository.
-
 ## Demonstration
 
-The application is demonstrated locally (reproducible demonstration, as allowed for grade 3.0):
+The application is demonstrated locally:
 
 - **Application URL after starting:** http://localhost:8080
 - **Screenshots:** see [Screenshots](#screenshots) below
@@ -265,6 +262,3 @@ Each feature was developed on its own branch and merged into `main` through a Pu
 - Spring AI Reference Documentation — https://docs.spring.io/spring-ai/reference/
 - Ollama — https://ollama.com
 - H2 Database — https://www.h2database.com
-- Reference platform — https://vistula.devlabs.pl/
-
-AI tools were used to help write code and documentation, as permitted by the course rules.
