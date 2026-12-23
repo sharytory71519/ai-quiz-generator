@@ -245,6 +245,14 @@ src/main/resources
 src/test/java/pl/vistula/quiz  # API and unit tests
 docs/screenshots/              # screenshots used in this README
 ```
+## Possible improvements
+
+- Teacher and student accounts with login, so only teachers can edit quizzes
+- PostgreSQL instead of H2 and public deployment, so the class can use one shared instance
+- Quiz access codes that a teacher shares with a class
+- Time limit per quiz and shuffled question order
+- Difficulty level and question count settings for AI generation
+- Statistics per question (which questions most students get wrong)
 
 ## Known limitations
 
