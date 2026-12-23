@@ -4,6 +4,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import pl.vistula.quiz.model.Question;
 import pl.vistula.quiz.model.Quiz;
+import pl.vistula.quiz.repo.AttemptRepository;
 import pl.vistula.quiz.repo.QuizRepository;
 import pl.vistula.quiz.web.QuizDtos.QuestionRequest;
 import pl.vistula.quiz.web.QuizDtos.QuizRequest;
@@ -14,9 +15,11 @@ import java.util.List;
 @Transactional
 public class QuizService {
     private final QuizRepository quizzes;
+    private final AttemptRepository attempts;
 
-    public QuizService(QuizRepository quizzes) {
+    public QuizService(QuizRepository quizzes, AttemptRepository attempts) {
         this.quizzes = quizzes;
+        this.attempts = attempts;
     }
 
     @Transactional(readOnly = true)
@@ -44,12 +47,17 @@ public class QuizService {
 
     public Quiz update(Long id, QuizRequest req) {
         Quiz quiz = get(id);
+        if (!attempts.findByQuizIdOrderByCreatedAtDesc(id).isEmpty()) {
+            attempts.deleteByQuiz(quiz);
+        }
         apply(quiz, req);
         return quiz;
     }
 
     public void delete(Long id) {
-        quizzes.delete(get(id));
+        Quiz quiz = get(id);
+        attempts.deleteByQuiz(quiz);
+        quizzes.delete(quiz);
     }
 
     private void apply(Quiz quiz, QuizRequest req) {
